@@ -19,7 +19,6 @@ section {
 
 
 h1 {
-    color: #4676A9;
     text-align: center;
     line-height: 1.1;
 }
@@ -28,10 +27,17 @@ h2 {
     color: #CB731C;
 }
 
+.teal-text {
+    color: #087a98;
+}
+
+.teal-bg {
+    padding: 20px;
+    border: #0b4a5a solid 10px;
+    background-color: #087a98;
+    color: #fff;
+}
 
 footer {
     text-align: center;
-    background-color: #22466C;
-    color: #fff;
-    padding: 2px;
 }
